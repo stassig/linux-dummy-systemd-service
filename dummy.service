@@ -1,0 +1,11 @@
+[Unit]
+Description=Dummy Background Service
+
+[Service]
+Type=simple
+ExecStart=/usr/local/bin/dummy.sh
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target
